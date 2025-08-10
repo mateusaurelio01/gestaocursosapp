@@ -1,0 +1,7 @@
+CREATE TABLE COURSES(
+id UUID PRIMARY KEY,
+description VARCHAR(250) NOT NULL,
+title VARCHAR(250) NOT NULL,
+instructor_id UUID NOT NULL,
+FOREIGN KEY (instructor_id) REFERENCES users(id)
+)
